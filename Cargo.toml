@@ -1,0 +1,12 @@
+[package]
+name = "memfd-mprotect-demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+memfd = "0.6.4"
+memmap2 = "0.9.8"
+libc = "0.2"
+region = "3.0.2"
+setjmp = "0.1.4"
+uuid = { version = "1.17.0", features = ["v4"] }
